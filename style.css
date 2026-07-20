@@ -96,7 +96,7 @@ ul, ol { list-style: none; }
 }
 
 /* ═══════════════════ HERO ═══════════════════ */
-.hero { padding: calc(var(--nav-h) + 5rem) 0 5rem; }
+.hero { padding: calc(var(--nav-h) + 5rem) 0 0rem; }
 
 .hero__layout {
   display: flex;
@@ -164,7 +164,7 @@ ul, ol { list-style: none; }
   transition: all 0.2s ease;
   cursor: pointer;
 }
-.btn--primary { background: var(--accent); color: #111; border: none; }
+.btn--primary { background: var(--accent); color: #ffffff; border: none; }
 .btn--primary:hover { opacity: 0.85; }
 .btn--outline { background: transparent; color: var(--text-dim); border: 1px solid var(--border); }
 .btn--outline:hover { border-color: var(--text-dim); color: var(--text); }

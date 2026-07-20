@@ -24,8 +24,7 @@
       "height": 320
     },
     "actions": [
-      { "label": "View Experience", "href": "#experience", "type": "primary" },
-      { "label": "Contact", "href": "#contact", "type": "outline" }
+      { "label": "Contact", "href": "#contact", "type": "primary" }
     ]
   },
   "sections": [

@@ -94,6 +94,9 @@ function renderApp(data) {
     html += `
       <header class="hero" id="hero">
         <div class="container hero__layout">
+          <div class="hero__photo">
+            <img src="${data.hero.photo.src}" alt="${data.hero.photo.alt}" width="${data.hero.photo.width}" height="${data.hero.photo.height}" id="hero-photo">
+          </div>
           <div class="hero__text">
             <p class="hero__greeting">${data.hero.greeting}</p>
             <h1 class="hero__name">${data.hero.name}</h1>
@@ -102,9 +105,6 @@ function renderApp(data) {
             <div class="hero__actions">
               ${actionsHtml}
             </div>
-          </div>
-          <div class="hero__photo">
-            <img src="${data.hero.photo.src}" alt="${data.hero.photo.alt}" width="${data.hero.photo.width}" height="${data.hero.photo.height}" id="hero-photo">
           </div>
         </div>
       </header>
