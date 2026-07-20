@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "title": "Nasree Hayeesama-ae — Researcher",
+    "description": "Nasree Hayeesama-ae — Robotics researcher at VISTEC, Thailand. Interests in robot learning, locomotion, and continual learning.",
+    "themeColor": "#111111",
+    "colorScheme": "dark"
+  },
+  "nav": [
+    { "label": "About", "href": "#about" },
+    { "label": "Education", "href": "#education" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Nasree Hayeesama-ae",
+    "role": "Robotics & AI Researcher",
+    "bio": "Incoming Master's student at <strong>BRAIN — Robotics Lab, VISTEC</strong>, Thailand. Investigating bio-inspired robotic adaptability through neural networks and sensory plasticity.",
+    "photo": {
+      "src": "img/main.jpg",
+      "alt": "Nasree Hayeesama-ae",
+      "width": 320,
+      "height": 320
+    },
+    "actions": [
+      { "label": "View Experience", "href": "#experience", "type": "primary" },
+      { "label": "Contact", "href": "#contact", "type": "outline" }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "title": "About",
+      "type": "about",
+      "items": [
+        {
+          "label": "Bio",
+          "content": "I am a robotics and AI researcher. I am exploring the boundary of robotics and AI, currently focusing on adaptive robot locomotion."
+        },
+        {
+          "label": "Research Interests",
+          "list": [
+            "Robot Learning",
+            "Robot Locomotion",
+            "Continual Learning",
+            "Online Learning"
+          ]
+        },
+        {
+          "label": "Affiliation",
+          "content": "BRAIN — Robotics Lab @ IST<br>Vidyasirimedhi Institute of Science and Technology (VISTEC)<br>Wangchan Valley, Rayong 21210, Thailand"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "type": "timeline",
+      "altBackground": true,
+      "items": [
+        {
+          "date": "Aug 2026",
+          "heading": "Master of Engineering in Information Science and Technology",
+          "org": "BRAIN — Robotics Lab @ IST, VISTEC",
+          "loc": "Rayong, Thailand",
+          "note": "Incoming Student"
+        },
+        {
+          "date": "Sep 2019 – Jul 2023",
+          "heading": "Bachelor's in Mechatronic Engineering",
+          "org": "Sakarya University of Applied Sciences",
+          "loc": "Sakarya, Türkiye",
+          "note": "CGPA 3.51 · Sponsored by Türkiye Scholarship",
+          "detail": "Thesis: \"Development of ROS-Based Robot Arm with Autonomous Object Grasping Ability\""
+        },
+        {
+          "date": "2012 – 2017",
+          "heading": "Gombak Integrated Fully Residential School",
+          "loc": "Kuala Lumpur, Malaysia",
+          "note": "Sponsored by Malaysian Ministry of Education Scholarship"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "title": "Experience",
+      "type": "timeline",
+      "items": [
+        {
+          "date": "Jul 2025 – Present",
+          "heading": "Research Intern",
+          "org": "BRAIN — Robotics Lab @ IST, VISTEC",
+          "loc": "Rayong, Thailand",
+          "detail": "Investigating sensory plasticity in Hebbian Neural Networks to enhance bio-inspired robotic adaptability in sensory impairment conditions. Advisors: Prof. Dr. Poramate Manoonpong & Dr. Worasuchad Haomachai. Supported by the Super AI Engineer program and TSRI funding."
+        },
+        {
+          "date": "Jul 2024 – Mar 2025",
+          "heading": "Mathematics, AIOT & Robotics Tutor",
+          "org": "Udomsasn Witya School",
+          "loc": "Yala, Thailand",
+          "detail": "Designed and delivered a hands-on AI and IoT curriculum for senior high school students, mentoring them through the full lifecycle of technical projects from programming to deployment."
+        },
+        {
+          "date": "Dec 2023 – Mar 2024",
+          "heading": "Teaching Assistant — Data Science & Analytics",
+          "org": "Fatoni University",
+          "loc": "Pattani, Thailand",
+          "detail": "Facilitated the Machine Learning course, guiding students through complex ML concepts using real-world case studies and hands-on Python exercises."
+        },
+        {
+          "date": "Feb 2023 – Jun 2023",
+          "heading": "AI/ML Intern",
+          "org": "Crea Cubed Inc.",
+          "loc": "San Francisco, CA, U.S. (Remote)",
+          "detail": "Engineered applications using LLM stacks (LangChain, Vector DB) and secured a hackathon victory with an Enterprise GPT solution."
+        },
+        {
+          "date": "Jan 2023 – Feb 2023",
+          "heading": "AI/ML Intern",
+          "org": "VISIGHT Technology",
+          "loc": "Istanbul, Türkiye",
+          "detail": "Developed an end-to-end machine learning pipeline for haze prediction and utilized Tableau to visualize complex dataset results for presentations."
+        },
+        {
+          "date": "Aug 2022 – Sep 2022",
+          "heading": "AI/ML Intern",
+          "org": "Novelty",
+          "loc": "Kocaeli, Türkiye",
+          "detail": "Implemented Computer Vision algorithms using OpenCV and Deep Learning frameworks while serving as a technical facilitator to educate peers on core Deep Learning principles."
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "Highlights",
+      "type": "gallery",
+      "altBackground": true,
+      "items": [
+        {
+          "src": "img/ai-researcher-award.jpg",
+          "alt": "Nasree receiving AI Researcher certificate at the Super AI Engineer program",
+          "caption": "Super AI Engineer — AI Researcher Certificate Ceremony"
+        },
+        {
+          "src": "img/teknofest.jpg",
+          "alt": "Nasree with teammates at TEKNOFEST competition",
+          "caption": "With the team at TEKNOFEST, Türkiye"
+        },
+        {
+          "src": "img/teknofest-work.png",
+          "alt": "Nasree and team working during TEKNOFEST AI competition",
+          "caption": "TEKNOFEST — AI in Healthcare Competition"
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "type": "timeline",
+      "items": [
+        {
+          "date": "2022 – 2023",
+          "heading": "Soft Robotic System on UAV",
+          "org": "TUBITAK 2209A Research Grant",
+          "loc": "Türkiye",
+          "detail": "Awarded a competitive research grant to design, develop, and integrate a novel soft robotic gripper system onto an Unmanned Aerial Vehicle (UAV)."
+        },
+        {
+          "date": "Apr 2023",
+          "heading": "AI in Transport @ TEKNOFEST 2023",
+          "org": "15th place nationally (among 233 teams)",
+          "loc": "Istanbul, Türkiye",
+          "detail": "Competed on a drone-based computer vision system for real-time parking availability and object detection."
+        },
+        {
+          "date": "Aug 2022",
+          "heading": "AI in Healthcare @ TEKNOFEST 2022",
+          "org": "7th place nationally (among 156 teams)",
+          "loc": "Samsun, Türkiye",
+          "detail": "Developed deep learning models to accurately detect abdominal diseases from CT scan imagery."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "intro": "Interested in collaboration? Feel free to reach out.",
+    "links": [
+      { "label": "nasree.h_s26@vistec.ac.th", "url": "mailto:nasree.h_s26@vistec.ac.th", "target": "_self" },
+      { "label": "GitHub ↗", "url": "https://github.com/nasree-hsm", "target": "_blank" },
+      { "label": "LinkedIn ↗", "url": "https://linkedin.com/in/nasree-hayeesama-ae-7a79a221b", "target": "_blank" }
+    ]
+  },
+  "footer": {
+    "text": "© 2025 Nasree Hayeesama-ae"
+  }
+}

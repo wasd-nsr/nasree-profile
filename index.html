@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nasree Hayeesama-ae — Robotics researcher at VISTEC, Thailand. Interests in robot learning, locomotion, and continual learning.">
+  <meta name="description" content="Nasree Hayeesama-ae — Researcher">
   <meta name="theme-color" content="#111111">
   <meta name="color-scheme" content="dark">
   <title>Nasree Hayeesama-ae — Researcher</title>
-
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -20,11 +20,7 @@
     <div class="container nav__inner">
       <a href="#" class="nav__logo" id="nav-logo">Nasree H.</a>
       <ul class="nav__links" id="nav-links">
-        <li><a href="#about" class="nav__link" id="nav-about">About</a></li>
-        <li><a href="#education" class="nav__link" id="nav-education">Education</a></li>
-        <li><a href="#experience" class="nav__link" id="nav-experience">Experience</a></li>
-        <li><a href="#projects" class="nav__link" id="nav-projects">Projects</a></li>
-        <li><a href="#contact" class="nav__link" id="nav-contact">Contact</a></li>
+        <!-- Injected by JS -->
       </ul>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
         <span></span><span></span>
@@ -32,262 +28,17 @@
     </div>
   </nav>
 
-  <!-- HERO -->
-  <header class="hero" id="hero">
-    <div class="container hero__layout">
-      <div class="hero__text">
-        <p class="hero__greeting">Hello, I'm</p>
-        <h1 class="hero__name">Nasree Hayeesama-ae</h1>
-        <p class="hero__role">Robotics &amp; AI Researcher</p>
-        <p class="hero__bio">
-          Incoming Master's student at <strong>BRAIN — Robotics Lab, VISTEC</strong>, Thailand.
-          Investigating bio-inspired robotic adaptability through neural networks and sensory plasticity.
-        </p>
-        <div class="hero__actions">
-          <a href="#experience" class="btn btn--primary" id="hero-cta-experience">View Experience</a>
-          <a href="#contact" class="btn btn--outline" id="hero-cta-contact">Contact</a>
-        </div>
-      </div>
-      <div class="hero__photo">
-        <img src="img/main.jpg" alt="Nasree Hayeesama-ae" width="320" height="320" id="hero-photo">
-      </div>
-    </div>
-  </header>
+  <!-- APP ROOT -->
+  <main id="app">
+    <div class="loading">Loading profile...</div>
+  </main>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="section__title">About</h2>
-      <div class="about__grid">
-        <div class="about__item" id="about-bio">
-          <h3 class="about__label">Bio</h3>
-          <p>
-            I am a robotics and AI researcher. 
-            I am exploring the boundary of robotics and AI, currently focusing on adaptive robot locomotion.
-          </p>
-        </div>
-        <div class="about__item" id="about-interests">
-          <h3 class="about__label">Research Interests</h3>
-          <ul class="interest__list">
-            <li>Robot Learning</li>
-            <li>Robot Locomotion</li>
-            <li>Continual Learning</li>
-            <li>Online Learning</li>
-          </ul>
-        </div>
-        <div class="about__item" id="about-affiliation">
-          <h3 class="about__label">Affiliation</h3>
-          <p>BRAIN — Robotics Lab @ IST</p>
-          <p>Vidyasirimedhi Institute of Science and Technology (VISTEC)</p>
-          <p>Wangchan Valley, Rayong 21210, Thailand</p>
-        </div>
-      </div>
+  <!-- NO-JS FALLBACK -->
+  <noscript>
+    <div class="container" style="padding-top: 100px; text-align: center;">
+      <p>Please enable JavaScript to view this portfolio.</p>
     </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section class="section section--alt" id="education">
-    <div class="container">
-      <h2 class="section__title">Education</h2>
-      <div class="timeline">
-        <article class="timeline__item" id="edu-vistec">
-          <span class="timeline__date">Aug 2026</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Master of Engineering in Information Science and Technology</h3>
-            <p class="timeline__org">BRAIN — Robotics Lab @ IST, VISTEC</p>
-            <p class="timeline__loc">Rayong, Thailand</p>
-            <p class="timeline__note">Incoming Student</p>
-          </div>
-        </article>
-        <article class="timeline__item" id="edu-sakarya">
-          <span class="timeline__date">Sep 2019 – Jul 2023</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Bachelor's in Mechatronic Engineering</h3>
-            <p class="timeline__org">Sakarya University of Applied Sciences</p>
-            <p class="timeline__loc">Sakarya, Türkiye</p>
-            <p class="timeline__note">CGPA 3.51 · Sponsored by Türkiye Scholarship</p>
-            <p class="timeline__detail">Thesis: "Development of ROS-Based Robot Arm with Autonomous Object Grasping Ability"</p>
-          </div>
-        </article>
-        <article class="timeline__item" id="edu-school">
-          <span class="timeline__date">2012 – 2017</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Gombak Integrated Fully Residential School</h3>
-            <p class="timeline__loc">Kuala Lumpur, Malaysia</p>
-            <p class="timeline__note">Sponsored by Malaysian Ministry of Education Scholarship</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="container">
-      <h2 class="section__title">Experience</h2>
-      <div class="timeline">
-        <article class="timeline__item" id="exp-brain">
-          <span class="timeline__date">Jul 2025 – Present</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Research Intern</h3>
-            <p class="timeline__org">BRAIN — Robotics Lab @ IST, VISTEC</p>
-            <p class="timeline__loc">Rayong, Thailand</p>
-            <p class="timeline__detail">
-              Investigating sensory plasticity in Hebbian Neural Networks to enhance bio-inspired
-              robotic adaptability in sensory impairment conditions.
-              Advisors: Prof. Dr. Poramate Manoonpong &amp; Dr. Worasuchad Haomachai.
-              Supported by the Super AI Engineer program and TSRI funding.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="exp-tutor">
-          <span class="timeline__date">Jul 2024 – Mar 2025</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Mathematics, AIOT &amp; Robotics Tutor</h3>
-            <p class="timeline__org">Udomsasn Witya School</p>
-            <p class="timeline__loc">Yala, Thailand</p>
-            <p class="timeline__detail">
-              Designed and delivered a hands-on AI and IoT curriculum for senior high school students,
-              mentoring them through the full lifecycle of technical projects from programming to deployment.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="exp-fatoni">
-          <span class="timeline__date">Dec 2023 – Mar 2024</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Teaching Assistant — Data Science &amp; Analytics</h3>
-            <p class="timeline__org">Fatoni University</p>
-            <p class="timeline__loc">Pattani, Thailand</p>
-            <p class="timeline__detail">
-              Facilitated the Machine Learning course, guiding students through complex ML concepts
-              using real-world case studies and hands-on Python exercises.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="exp-crea">
-          <span class="timeline__date">Feb 2023 – Jun 2023</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">AI/ML Intern</h3>
-            <p class="timeline__org">Crea Cubed Inc.</p>
-            <p class="timeline__loc">San Francisco, CA, U.S. (Remote)</p>
-            <p class="timeline__detail">
-              Engineered applications using LLM stacks (LangChain, Vector DB) and secured a hackathon victory
-              with an Enterprise GPT solution.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="exp-visight">
-          <span class="timeline__date">Jan 2023 – Feb 2023</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">AI/ML Intern</h3>
-            <p class="timeline__org">VISIGHT Technology</p>
-            <p class="timeline__loc">Istanbul, Türkiye</p>
-            <p class="timeline__detail">
-              Developed an end-to-end machine learning pipeline for haze prediction and utilized Tableau
-              to visualize complex dataset results for presentations.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="exp-novelty">
-          <span class="timeline__date">Aug 2022 – Sep 2022</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">AI/ML Intern</h3>
-            <p class="timeline__org">Novelty</p>
-            <p class="timeline__loc">Kocaeli, Türkiye</p>
-            <p class="timeline__detail">
-              Implemented Computer Vision algorithms using OpenCV and Deep Learning frameworks
-              while serving as a technical facilitator to educate peers on core Deep Learning principles.
-            </p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALLERY -->
-  <section class="section section--alt" id="gallery">
-    <div class="container">
-      <h2 class="section__title">Highlights</h2>
-      <div class="gallery">
-        <figure class="gallery__item" id="gallery-award">
-          <img src="img/ai-researcher-award.jpg" alt="Nasree receiving AI Researcher certificate at the Super AI Engineer program" loading="lazy">
-          <figcaption>Super AI Engineer — AI Researcher Certificate Ceremony</figcaption>
-        </figure>
-        <figure class="gallery__item" id="gallery-teknofest-team">
-          <img src="img/teknofest.jpg" alt="Nasree with teammates at TEKNOFEST competition" loading="lazy">
-          <figcaption>With the team at TEKNOFEST, Türkiye</figcaption>
-        </figure>
-        <figure class="gallery__item" id="gallery-teknofest-work">
-          <img src="img/teknofest-work.png" alt="Nasree and team working during TEKNOFEST AI competition" loading="lazy">
-          <figcaption>TEKNOFEST — AI in Healthcare Competition</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <div class="container">
-      <h2 class="section__title">Projects</h2>
-      <div class="timeline">
-        <article class="timeline__item" id="proj-tubitak">
-          <span class="timeline__date">2022 – 2023</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">Soft Robotic System on UAV</h3>
-            <p class="timeline__org">TUBITAK 2209A Research Grant</p>
-            <p class="timeline__loc">Türkiye</p>
-            <p class="timeline__detail">
-              Awarded a competitive research grant to design, develop, and integrate a novel
-              soft robotic gripper system onto an Unmanned Aerial Vehicle (UAV).
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="proj-teknofest23">
-          <span class="timeline__date">Apr 2023</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">AI in Transport @ TEKNOFEST 2023</h3>
-            <p class="timeline__org">15th place nationally (among 233 teams)</p>
-            <p class="timeline__loc">Istanbul, Türkiye</p>
-            <p class="timeline__detail">
-              Competed on a drone-based computer vision system for real-time parking availability
-              and object detection.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item" id="proj-teknofest22">
-          <span class="timeline__date">Aug 2022</span>
-          <div class="timeline__body">
-            <h3 class="timeline__heading">AI in Healthcare @ TEKNOFEST 2022</h3>
-            <p class="timeline__org">7th place nationally (among 156 teams)</p>
-            <p class="timeline__loc">Samsun, Türkiye</p>
-            <p class="timeline__detail">
-              Developed deep learning models to accurately detect abdominal diseases from CT scan imagery.
-            </p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="container">
-      <h2 class="section__title">Contact</h2>
-      <p class="contact__intro">Interested in collaboration? Feel free to reach out.</p>
-      <ul class="contact__list">
-        <li><a href="mailto:nasree.h_s26@vistec.ac.th" class="contact__link" id="contact-email">nasree.h_s26@vistec.ac.th</a></li>
-        <li><a href="https://github.com/nasree-hsm" class="contact__link" target="_blank" rel="noopener noreferrer" id="contact-github">GitHub ↗</a></li>
-        <li><a href="https://linkedin.com/in/nasree-hayeesama-ae-7a79a221b" class="contact__link" target="_blank" rel="noopener noreferrer" id="contact-linkedin">LinkedIn ↗</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer" id="footer">
-    <div class="container">
-      <p>&copy; 2025 Nasree Hayeesama-ae</p>
-    </div>
-  </footer>
+  </noscript>
 
   <script src="script.js"></script>
 </body>

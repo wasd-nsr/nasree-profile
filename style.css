@@ -11,7 +11,7 @@
   --accent:     #7eb8da;
   --border:     #222;
   --font:       'Inter', system-ui, sans-serif;
-  --max-w:      720px;
+  --max-w:      800px;
   --nav-h:      3.5rem;
 
   color-scheme: dark;
@@ -113,10 +113,10 @@ ul, ol { list-style: none; }
 
 .hero__photo img {
   width: 280px;
-  height: 280px;
-  border-radius: 50%;
+  /* height: 280px; */
+  /* border-radius: 50%; */
   object-fit: cover;
-  border: 2px solid var(--border);
+  /* border: 2px solid var(--border); */
   box-shadow: 0 8px 32px hsl(0 0% 0% / 0.3);
 }
 
@@ -348,6 +348,14 @@ ul, ol { list-style: none; }
 
   .timeline__item { flex-direction: column; gap: 0.25rem; }
   .timeline__date { min-width: auto; }
+}
+
+/* ═══════════════════ UTILITIES ═══════════════════ */
+.loading {
+  padding: 100px 0;
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 1.1rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

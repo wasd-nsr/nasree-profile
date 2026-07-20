@@ -1,36 +1,43 @@
-# Nasree — Research Profile
+# Nasree Hayeesama-ae — Researcher Profile
 
-A personal academic/research profile website, built as a static GitHub Pages site.
+This is a clean, minimal, data-driven academic profile website. The site is structured so that you never have to edit HTML or CSS to update your content — everything is generated from a single JSON file.
 
-## Features
+## How to Edit Your Information
 
-- 🌑 **Dark mode** — deep-space dark theme with glassmorphism cards
-- ✨ **Animated hero** — gradient orbs, counter stats, scroll-reveal effects
-- 📄 **Publications** — showcase your papers with PDF/DOI links
-- 🔬 **Research areas** — highlight your focus areas with keyword tags
-- 📱 **Responsive** — works on desktop, tablet, and mobile
-- ♿ **Accessible** — respects `prefers-reduced-motion`
+All of the content on this website (hero text, education, experience, gallery, projects, and contact links) is stored in a single JSON file.
+
+1. Open `data/profile.json`
+2. Find the section you want to edit. For example, to add a new project, scroll down to the `projects` section and add a new object to the `items` array.
+3. Save the file. The site will automatically reflect your changes on the next reload.
+
+Example of adding a new experience:
+```json
+{
+  "date": "Aug 2026 – Present",
+  "heading": "Master's Student",
+  "org": "VISTEC",
+  "loc": "Rayong, Thailand",
+  "detail": "Working on advanced robotics."
+}
+```
+
+## Local Development
+
+You don't need any complex build tools to run this site locally. Since it uses pure HTML, CSS, and Vanilla JS, any simple static server will work.
+
+```bash
+# Using Python (recommended)
+python3 -m http.server 8080
+```
+Then open `http://localhost:8080` in your browser.
 
 ## Deployment to GitHub Pages
 
-1. Create a repository on GitHub named `nasree_main` (or any name).
-2. Push this repo:
-   ```bash
-   git remote add origin https://github.com/<your-username>/nasree_main.git
-   git push -u origin main
-   ```
-3. Go to **Settings → Pages** → set Source to **Deploy from a branch**, select `main`, root `/`.
-4. Your site will be live at `https://<your-username>.github.io/nasree_main/`.
+This site is fully compatible with GitHub Pages.
 
-## Customisation
-
-Edit `index.html` to update:
-- Your name, title, and bio
-- Education and affiliation details
-- Research area descriptions and keywords
-- Publication entries (titles, authors, venues, links)
-- Contact links (email, Google Scholar, GitHub, LinkedIn)
-
-## License
-
-MIT
+1. Push this repository to GitHub.
+2. Go to your repository settings on GitHub.
+3. Navigate to **Pages** in the left sidebar.
+4. Under **Build and deployment**, set the **Source** to `Deploy from a branch`.
+5. Under **Branch**, select `main` (or `master`) and save.
+6. Your site will be live at `https://<your-username>.github.io/<repository-name>/`.
