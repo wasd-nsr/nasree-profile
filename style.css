@@ -4,17 +4,17 @@
    ═══════════════════════════════════════════════════════ */
 
 :root {
-  --bg:         #111;
-  --bg-alt:     #161616;
-  --text:       #e8e8e8;
-  --text-dim:   #888;
-  --accent:     #7eb8da;
-  --border:     #222;
+  --bg:         #fafafa;
+  --bg-alt:     #ffffff;
+  --text:       #222222;
+  --text-dim:   #666666;
+  --accent:     #005bb5;
+  --border:     #e5e5e5;
   --font:       'Inter', system-ui, sans-serif;
   --max-w:      800px;
   --nav-h:      3.5rem;
 
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 /* ── Reset ── */
@@ -49,7 +49,7 @@ ul, ol { list-style: none; }
   inset: 0 0 auto;
   z-index: 50;
   height: var(--nav-h);
-  background: hsl(0 0% 7% / 0.85);
+  background: hsl(0 0% 100% / 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
@@ -330,7 +330,7 @@ ul, ol { list-style: none; }
     flex-direction: column;
     padding: 1.5rem;
     gap: 1.25rem;
-    background: hsl(0 0% 7% / 0.95);
+    background: hsl(0 0% 100% / 0.95);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
