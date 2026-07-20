@@ -96,7 +96,28 @@ ul, ol { list-style: none; }
 }
 
 /* ═══════════════════ HERO ═══════════════════ */
-.hero { padding: calc(var(--nav-h) + 6rem) 0 5rem; }
+.hero { padding: calc(var(--nav-h) + 5rem) 0 5rem; }
+
+.hero__layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.hero__text { flex: 1; }
+
+.hero__photo {
+  flex-shrink: 0;
+}
+
+.hero__photo img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+}
 
 .hero__greeting {
   font-size: 0.8rem;
@@ -285,7 +306,9 @@ ul, ol { list-style: none; }
   .nav__toggle.is-active span:first-child { transform: rotate(45deg) translate(3px, 3px); }
   .nav__toggle.is-active span:last-child  { transform: rotate(-45deg) translate(3px, -3px); }
 
-  .hero__actions { flex-direction: column; align-items: flex-start; }
+  .hero__layout { flex-direction: column-reverse; text-align: center; gap: 2rem; }
+  .hero__photo img { width: 160px; height: 160px; }
+  .hero__actions { flex-direction: column; align-items: center; }
 
   .timeline__item { flex-direction: column; gap: 0.25rem; }
   .timeline__date { min-width: auto; }
