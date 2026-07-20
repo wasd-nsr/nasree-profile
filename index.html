@@ -4,24 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Research profile and academic portfolio — publications, research interests, and contact information.">
-  <meta name="theme-color" content="#0a0a1a">
+  <meta name="theme-color" content="#111111">
   <meta name="color-scheme" content="dark">
   <title>Research Profile — Nasree</title>
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+  <!-- NAV -->
   <nav class="nav" id="main-nav">
-    <div class="nav__container">
-      <a href="#hero" class="nav__logo" id="nav-logo">
-        <span class="nav__logo-icon">◆</span> Nasree
-      </a>
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo" id="nav-logo">Nasree</a>
       <ul class="nav__links" id="nav-links">
         <li><a href="#about" class="nav__link" id="nav-about">About</a></li>
         <li><a href="#research" class="nav__link" id="nav-research">Research</a></li>
@@ -29,247 +26,104 @@
         <li><a href="#contact" class="nav__link" id="nav-contact">Contact</a></li>
       </ul>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+        <span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <!-- HERO -->
   <header class="hero" id="hero">
-    <div class="hero__bg">
-      <div class="hero__orb hero__orb--1"></div>
-      <div class="hero__orb hero__orb--2"></div>
-      <div class="hero__orb hero__orb--3"></div>
-      <div class="hero__grid"></div>
-    </div>
-
-    <div class="hero__content">
-      <div class="hero__badge">
-        <span class="hero__badge-dot"></span>
-        Open to Collaboration
-      </div>
-      <h1 class="hero__title">
-        <span class="hero__title-line hero__title-line--1">Hello, I'm</span>
-        <span class="hero__title-line hero__title-line--2">
-          <span class="hero__name">Nasree</span>
-        </span>
-      </h1>
-      <p class="hero__subtitle">Researcher &amp; Scientist</p>
-      <p class="hero__description">
-        Exploring the frontiers of knowledge through rigorous research and innovative methodologies.
-        Passionate about advancing understanding in my field.
+    <div class="container">
+      <p class="hero__greeting">Hello, I'm</p>
+      <h1 class="hero__name">Nasree</h1>
+      <p class="hero__role">Researcher &amp; Scientist</p>
+      <p class="hero__bio">
+        Exploring the frontiers of knowledge through rigorous research
+        and innovative methodologies.
       </p>
       <div class="hero__actions">
-        <a href="#publications" class="btn btn--primary" id="hero-cta-publications">
-          View Publications
-          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M7 17L17 7M17 7H7M17 7V17"/>
-          </svg>
-        </a>
-        <a href="#contact" class="btn btn--ghost" id="hero-cta-contact">Get in Touch</a>
-      </div>
-
-      <div class="hero__stats">
-        <div class="hero__stat" id="stat-publications">
-          <span class="hero__stat-number" data-target="12">0</span>
-          <span class="hero__stat-label">Publications</span>
-        </div>
-        <div class="hero__stat" id="stat-citations">
-          <span class="hero__stat-number" data-target="150">0</span>
-          <span class="hero__stat-label">Citations</span>
-        </div>
-        <div class="hero__stat" id="stat-projects">
-          <span class="hero__stat-number" data-target="5">0</span>
-          <span class="hero__stat-label">Projects</span>
-        </div>
+        <a href="#publications" class="btn btn--primary" id="hero-cta-publications">Publications</a>
+        <a href="#contact" class="btn btn--outline" id="hero-cta-contact">Contact</a>
       </div>
     </div>
   </header>
 
-  <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
-  <section class="section about" id="about">
-    <div class="section__container">
-      <div class="section__header">
-        <span class="section__tag">About Me</span>
-        <h2 class="section__title">Research Journey</h2>
-        <p class="section__subtitle">
-          A brief overview of my academic background and research philosophy.
-        </p>
-      </div>
-
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">About</h2>
       <div class="about__grid">
-        <div class="about__card glass-card" id="about-bio">
-          <div class="about__card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"/>
-            </svg>
-          </div>
-          <h3 class="about__card-title">Biography</h3>
-          <p class="about__card-text">
-            I am a researcher dedicated to pushing the boundaries of my field. My work focuses on developing
-            novel approaches and methodologies that address fundamental questions in science and engineering.
+        <div class="about__item" id="about-bio">
+          <h3 class="about__label">Biography</h3>
+          <p>
+            I am a researcher dedicated to pushing the boundaries of my field.
+            My work focuses on developing novel approaches and methodologies
+            that address fundamental questions in science and engineering.
           </p>
         </div>
-
-        <div class="about__card glass-card" id="about-education">
-          <div class="about__card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a23.54 23.54 0 0 0-2.688 6.352A48.62 48.62 0 0 1 12 22.5a48.62 48.62 0 0 1 10.421-1.998 23.54 23.54 0 0 0-2.688-6.352m-15.482 0L12 2.25l7.741 7.897"/>
-            </svg>
-          </div>
-          <h3 class="about__card-title">Education</h3>
-          <p class="about__card-text">
-            Ph.D. in [Your Field] — [University Name]<br>
-            M.Sc. in [Your Field] — [University Name]<br>
-            B.Sc. in [Your Field] — [University Name]
-          </p>
+        <div class="about__item" id="about-education">
+          <h3 class="about__label">Education</h3>
+          <p>Ph.D. in [Your Field] — [University Name]</p>
+          <p>M.Sc. in [Your Field] — [University Name]</p>
+          <p>B.Sc. in [Your Field] — [University Name]</p>
         </div>
-
-        <div class="about__card glass-card" id="about-affiliation">
-          <div class="about__card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21"/>
-            </svg>
-          </div>
-          <h3 class="about__card-title">Affiliation</h3>
-          <p class="about__card-text">
-            [Department / Lab Name]<br>
-            [University / Institution Name]<br>
-            [City, Country]
-          </p>
+        <div class="about__item" id="about-affiliation">
+          <h3 class="about__label">Affiliation</h3>
+          <p>[Department / Lab Name]</p>
+          <p>[University / Institution Name]</p>
+          <p>[City, Country]</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════ RESEARCH ═══════════════════════ -->
-  <section class="section research" id="research">
-    <div class="section__container">
-      <div class="section__header">
-        <span class="section__tag">Focus Areas</span>
-        <h2 class="section__title">Research Interests</h2>
-        <p class="section__subtitle">
-          Core topics and methodologies that drive my research agenda.
-        </p>
-      </div>
-
-      <div class="research__grid">
-        <article class="research__card glass-card" id="research-area-1">
-          <div class="research__card-number">01</div>
-          <h3 class="research__card-title">Research Area One</h3>
-          <p class="research__card-text">
-            Description of your first major research area. Explain the problems you tackle,
-            the methods you use, and why this work matters.
-          </p>
-          <div class="research__card-tags">
-            <span class="tag">Keyword 1</span>
-            <span class="tag">Keyword 2</span>
-            <span class="tag">Keyword 3</span>
-          </div>
-        </article>
-
-        <article class="research__card glass-card" id="research-area-2">
-          <div class="research__card-number">02</div>
-          <h3 class="research__card-title">Research Area Two</h3>
-          <p class="research__card-text">
-            Description of your second major research area. Discuss the challenges,
-            contributions, and impact of this line of inquiry.
-          </p>
-          <div class="research__card-tags">
-            <span class="tag">Keyword 4</span>
-            <span class="tag">Keyword 5</span>
-            <span class="tag">Keyword 6</span>
-          </div>
-        </article>
-
-        <article class="research__card glass-card" id="research-area-3">
-          <div class="research__card-number">03</div>
-          <h3 class="research__card-title">Research Area Three</h3>
-          <p class="research__card-text">
-            Description of your third research interest. Highlight interdisciplinary connections,
-            collaborations, and future directions.
-          </p>
-          <div class="research__card-tags">
-            <span class="tag">Keyword 7</span>
-            <span class="tag">Keyword 8</span>
-            <span class="tag">Keyword 9</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════ PUBLICATIONS ═══════════════════════ -->
-  <section class="section publications" id="publications">
-    <div class="section__container">
-      <div class="section__header">
-        <span class="section__tag">Selected Works</span>
-        <h2 class="section__title">Publications</h2>
-        <p class="section__subtitle">
-          Recent peer-reviewed publications and conference proceedings.
-        </p>
-      </div>
-
-      <div class="publications__list">
-        <article class="pub glass-card" id="pub-1">
-          <div class="pub__year">2025</div>
-          <div class="pub__content">
-            <h3 class="pub__title">Title of Your First Paper</h3>
-            <p class="pub__authors"><strong>Nasree</strong>, Co-Author A., Co-Author B.</p>
-            <p class="pub__venue">
-              <em>Journal / Conference Name</em>, Vol. XX, pp. 1–15.
+  <!-- RESEARCH -->
+  <section class="section section--alt" id="research">
+    <div class="container">
+      <h2 class="section__title">Research Interests</h2>
+      <div class="research__list">
+        <article class="research__item" id="research-area-1">
+          <span class="research__num">01</span>
+          <div>
+            <h3 class="research__name">Research Area One</h3>
+            <p>
+              Description of your first major research area. Explain the problems
+              you tackle, the methods you use, and why this work matters.
             </p>
-            <div class="pub__links">
-              <a href="#" class="pub__link" id="pub-1-pdf">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m.75 12 3 3m0 0 3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"/></svg>
-                PDF
-              </a>
-              <a href="#" class="pub__link" id="pub-1-doi">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m9.863-3.113a4.5 4.5 0 0 0-1.242-7.244l-4.5-4.5a4.5 4.5 0 0 0-6.364 6.364l1.757 1.757" transform="translate(2,2) scale(0.83)"/></svg>
-                DOI
-              </a>
+            <div class="research__tags">
+              <span class="tag">Keyword 1</span>
+              <span class="tag">Keyword 2</span>
+              <span class="tag">Keyword 3</span>
             </div>
           </div>
         </article>
-
-        <article class="pub glass-card" id="pub-2">
-          <div class="pub__year">2024</div>
-          <div class="pub__content">
-            <h3 class="pub__title">Title of Your Second Paper</h3>
-            <p class="pub__authors"><strong>Nasree</strong>, Co-Author C., Co-Author D.</p>
-            <p class="pub__venue">
-              <em>Journal / Conference Name</em>, Vol. YY, pp. 100–120.
+        <article class="research__item" id="research-area-2">
+          <span class="research__num">02</span>
+          <div>
+            <h3 class="research__name">Research Area Two</h3>
+            <p>
+              Description of your second major research area. Discuss the challenges,
+              contributions, and impact of this line of inquiry.
             </p>
-            <div class="pub__links">
-              <a href="#" class="pub__link" id="pub-2-pdf">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m.75 12 3 3m0 0 3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"/></svg>
-                PDF
-              </a>
-              <a href="#" class="pub__link" id="pub-2-doi">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m9.863-3.113a4.5 4.5 0 0 0-1.242-7.244l-4.5-4.5a4.5 4.5 0 0 0-6.364 6.364l1.757 1.757" transform="translate(2,2) scale(0.83)"/></svg>
-                DOI
-              </a>
+            <div class="research__tags">
+              <span class="tag">Keyword 4</span>
+              <span class="tag">Keyword 5</span>
+              <span class="tag">Keyword 6</span>
             </div>
           </div>
         </article>
-
-        <article class="pub glass-card" id="pub-3">
-          <div class="pub__year">2023</div>
-          <div class="pub__content">
-            <h3 class="pub__title">Title of Your Third Paper</h3>
-            <p class="pub__authors"><strong>Nasree</strong>, Co-Author E., Co-Author F., Co-Author G.</p>
-            <p class="pub__venue">
-              <em>Proceedings of Conference Name</em>, pp. 45–58.
+        <article class="research__item" id="research-area-3">
+          <span class="research__num">03</span>
+          <div>
+            <h3 class="research__name">Research Area Three</h3>
+            <p>
+              Description of your third research interest. Highlight interdisciplinary
+              connections, collaborations, and future directions.
             </p>
-            <div class="pub__links">
-              <a href="#" class="pub__link" id="pub-3-pdf">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m.75 12 3 3m0 0 3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"/></svg>
-                PDF
-              </a>
-              <a href="#" class="pub__link" id="pub-3-arxiv">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg>
-                arXiv
-              </a>
+            <div class="research__tags">
+              <span class="tag">Keyword 7</span>
+              <span class="tag">Keyword 8</span>
+              <span class="tag">Keyword 9</span>
             </div>
           </div>
         </article>
@@ -277,58 +131,69 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
-  <section class="section contact" id="contact">
-    <div class="section__container">
-      <div class="section__header">
-        <span class="section__tag">Get in Touch</span>
-        <h2 class="section__title">Contact</h2>
-        <p class="section__subtitle">
-          Interested in collaboration? Feel free to reach out.
-        </p>
-      </div>
-
-      <div class="contact__grid">
-        <a href="mailto:your.email@example.com" class="contact__card glass-card" id="contact-email">
-          <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/>
-          </svg>
-          <span class="contact__label">Email</span>
-          <span class="contact__value">your.email@example.com</span>
-        </a>
-
-        <a href="https://scholar.google.com/" class="contact__card glass-card" target="_blank" rel="noopener noreferrer" id="contact-scholar">
-          <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/>
-          </svg>
-          <span class="contact__label">Google Scholar</span>
-          <span class="contact__value">View Profile</span>
-        </a>
-
-        <a href="https://github.com/nasree-hsm" class="contact__card glass-card" target="_blank" rel="noopener noreferrer" id="contact-github">
-          <svg class="contact__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
-          </svg>
-          <span class="contact__label">GitHub</span>
-          <span class="contact__value">nasree-hsm</span>
-        </a>
-
-        <a href="https://www.linkedin.com/" class="contact__card glass-card" target="_blank" rel="noopener noreferrer" id="contact-linkedin">
-          <svg class="contact__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123ZM6.863 20.452H3.812V9h3.051v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/>
-          </svg>
-          <span class="contact__label">LinkedIn</span>
-          <span class="contact__value">View Profile</span>
-        </a>
-      </div>
+  <!-- PUBLICATIONS -->
+  <section class="section" id="publications">
+    <div class="container">
+      <h2 class="section__title">Publications</h2>
+      <ol class="pub__list">
+        <li class="pub" id="pub-1">
+          <span class="pub__year">2025</span>
+          <div class="pub__body">
+            <p class="pub__title">Title of Your First Paper</p>
+            <p class="pub__meta"><strong>Nasree</strong>, Co-Author A., Co-Author B.</p>
+            <p class="pub__meta"><em>Journal / Conference Name</em>, Vol. XX, pp. 1–15.</p>
+            <div class="pub__links">
+              <a href="#" class="pub__link" id="pub-1-pdf">PDF</a>
+              <a href="#" class="pub__link" id="pub-1-doi">DOI</a>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="pub-2">
+          <span class="pub__year">2024</span>
+          <div class="pub__body">
+            <p class="pub__title">Title of Your Second Paper</p>
+            <p class="pub__meta"><strong>Nasree</strong>, Co-Author C., Co-Author D.</p>
+            <p class="pub__meta"><em>Journal / Conference Name</em>, Vol. YY, pp. 100–120.</p>
+            <div class="pub__links">
+              <a href="#" class="pub__link" id="pub-2-pdf">PDF</a>
+              <a href="#" class="pub__link" id="pub-2-doi">DOI</a>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="pub-3">
+          <span class="pub__year">2023</span>
+          <div class="pub__body">
+            <p class="pub__title">Title of Your Third Paper</p>
+            <p class="pub__meta"><strong>Nasree</strong>, Co-Author E., Co-Author F., Co-Author G.</p>
+            <p class="pub__meta"><em>Proceedings of Conference Name</em>, pp. 45–58.</p>
+            <div class="pub__links">
+              <a href="#" class="pub__link" id="pub-3-pdf">PDF</a>
+              <a href="#" class="pub__link" id="pub-3-arxiv">arXiv</a>
+            </div>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <!-- CONTACT -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <h2 class="section__title">Contact</h2>
+      <p class="contact__intro">Interested in collaboration? Feel free to reach out.</p>
+      <ul class="contact__list">
+        <li><a href="mailto:your.email@example.com" class="contact__link" id="contact-email">your.email@example.com</a></li>
+        <li><a href="https://scholar.google.com/" class="contact__link" target="_blank" rel="noopener noreferrer" id="contact-scholar">Google Scholar ↗</a></li>
+        <li><a href="https://github.com/nasree-hsm" class="contact__link" target="_blank" rel="noopener noreferrer" id="contact-github">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/" class="contact__link" target="_blank" rel="noopener noreferrer" id="contact-linkedin">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
   <footer class="footer" id="footer">
-    <div class="footer__container">
-      <p class="footer__text">&copy; 2025 Nasree. All rights reserved.</p>
-      <p class="footer__text footer__text--small">Built with ♥ for research and discovery.</p>
+    <div class="container">
+      <p>&copy; 2025 Nasree</p>
     </div>
   </footer>
 
